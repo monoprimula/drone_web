@@ -1,14 +1,19 @@
-import React from 'react';
-import Home from './pages/Home';
-import './App.css';
+import React from "react";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import Home from "./pages/Home";
+import Admin from "./pages/Admin";
+import Dashboard from "./pages/Dashboard"; 
+import "./App.css";
 
 function App() {
   return (
-    <>
-
-      <Home />
-
-    </>
+    <Router>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/admin" element={<Admin />} />
+        <Route path="/dashboard" element={<Dashboard />} />
+      </Routes>
+    </Router>
   );
 }
 

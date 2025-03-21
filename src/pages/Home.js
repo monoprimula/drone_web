@@ -10,7 +10,7 @@ import {
   Map,
   ChevronDown
 } from 'lucide-react';
-import logo from '../assets/logo.jpg';
+
 import '../styles/Home.css';
 
 function FeatureCard({ icon: Icon, title, description }) {
