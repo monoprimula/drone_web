@@ -1,0 +1,42 @@
+.main-panel {
+    flex: 1;
+    min-height: 100vh;
+    overflow: auto;
+    color: #ffffff;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #0f172a;
+    transition: margin-left 0.3s ease-in-out;
+  }
+  
+  .main-panel.open {
+    margin-left: 250px;  
+  }
+  
+  .main-panel.closed {
+    margin-left: 60px;   
+  }
+  
+  .panel-container {
+    max-width: 1200px;
+    padding: 20px 30px;
+    margin: 0 auto;
+  }
+  
+  .panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+  }
+  
+  .panel-header h2 {
+    font-size: 25px;
+    font-weight: bold;
+  }
+  
+  .panel-content {
+    width: 100%;
+  }
+  .main-panel {
+    margin-top: 25px; 
+  }

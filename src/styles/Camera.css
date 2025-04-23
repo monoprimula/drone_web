@@ -1,0 +1,132 @@
+.camera-container {
+    padding: 20px;
+    font-family: 'Segoe UI', sans-serif;
+    color: #fff;
+  }
+  
+  .camera-card {
+    background: #1f2937;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+  
+  .camera-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .btn {
+    padding: 7px 14px;
+    border-radius: 8px;
+    color: #fff; cursor: pointer;
+    display: flex; align-items: center;
+    border: none;
+  }
+  
+  .btn svg { margin-right: 7px; }
+  .off { background: #2563eb; }
+  .on { background: #22c55e; }
+  .recording { background: #ef4444; }
+  
+  .camera-screen {
+    background: black;
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+    aspect-ratio: 16/9;
+    margin: 20px 0;
+  }
+  
+  .camera-screen img { width: 100%; height: 100%; object-fit: cover; }
+  
+  .camera-off, .record-icon, .resolution-label {
+    position: absolute;
+    display: flex; justify-content: center; align-items: center;
+  }
+  
+  .camera-off {
+    top:50%; left:50%;
+    transform:translate(-50%, -50%);
+    color:#9ca3af; flex-direction:column;
+  }
+  
+  .record-icon, .resolution-label {
+    padding:5px 10px; color:white; font-size:14px;
+  }
+  
+  .record-icon {
+    top:10px; right:10px; background:#ef4444; border-radius:5px;
+  }
+  
+  .resolution-label {
+    bottom:10px; right:10px; background:rgba(0,0,0,0.5); border-radius:5px;
+  }
+  
+  .camera-controls { display: grid; grid-template-columns: repeat(auto-fit,minmax(120px,1fr)); gap: 6px; }
+  .camera-controls button {background:#374151; padding:8px; cursor:pointer; display:flex; align-items:center; justify-content:center; border:none; border-radius: 6px; color:white;}
+  .camera-controls button:disabled{opacity:0.5;cursor:not-allowed;}
+  .camera-controls svg {margin-right:4px;}
+  
+  .camera-info-grid {display:flex; gap:8px; padding-top:10px;}
+  .info-card{background:#374151; padding:10px; border-radius:8px; flex:1;}
+  .info-card span {display:block; font-weight:bold; font-size:16px; padding-top:5px;} 
+  .info-card svg {margin-right:5px;}
+  
+  .settings-group label{font-size:14px;padding:5px;display:block;}
+  select,input[type=range]{width:100%;padding:8px; border-radius:6px; background:#374151; color:white;border:none;}
+  .range-labels{display:flex;justify-content:space-between;color:#9ca3af;font-size:13px;}
+
+  .photos-card {
+    background:#1f2937;
+    border-radius:12px;
+    padding:20px;
+    margin-bottom:20px;
+  }
+  
+  .photo-gallery {
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+    justify-content:flex-start;
+  }
+  
+  .photo-item {
+    width: 150px;
+    background:#374151;
+    border-radius:8px;
+    overflow:hidden;
+    position:relative;
+  }
+  
+  .photo-item img {
+    width:100%;
+    height:100px;
+    object-fit:cover;
+  }
+  
+  .photo-info {
+    padding:6px;
+    font-size:11px;
+    color:#ddd;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#111827;
+  }
+  
+  .delete-btn {
+    background:none;
+    border:none;
+    cursor:pointer;
+    color:#f87171;
+    padding:3px;
+  }
+  
+  .no-photos {
+    color: #9ca3af;
+    text-align:center;
+    font-size:14px;
+    padding:15px;
+  }

@@ -1,0 +1,110 @@
+.weather-container{
+    font-family:'Segoe UI',sans-serif;
+    color:#fff;
+    padding:20px;
+  }
+  
+  .weather-card{
+    background:#1f2937;
+    border-radius:12px;
+    padding:20px;
+    margin-bottom:20px;
+  }
+  
+  .weather-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+  }
+  
+  .header-left{
+    display:flex;
+    align-items:center;
+  }
+  
+  .header-left h2{
+    font-size:1.4em;
+    margin:0;
+  }
+  
+  .header-left svg{
+    margin-right:12px;
+  }
+  
+  .header-left p{
+    color:#aaa;
+  }
+  
+  .flight-condition{
+    padding:8px 16px;
+    border-radius:8px;
+    color:#fff;
+    font-weight:bold;
+  }
+  
+  .weather-grid{
+    display:grid;
+    gap:20px;
+    grid-template-columns:repeat(auto-fit,minmax(340px,1fr));
+  }
+  
+  .weather-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#374151;
+    padding:10px;
+    border-radius:8px;
+    font-size:0.9em;
+    margin:8px 0;
+  }
+  
+  .bar-bg{
+    background:#374151;
+    border-radius:6px;
+    height:8px;
+    margin:5px 0;
+    overflow:hidden;
+  }
+  
+  .bar-fill{
+    height:100%;
+  }
+  
+  .condition-bar{
+    margin-top:12px;
+  }
+  
+  .condition-bar span{
+    display:flex;
+    justify-content:space-between;
+    font-size:0.9em;
+  }
+  
+  .condition-bar small{
+    color:#9ca3af;
+    font-size:0.8em;
+  }
+  
+  .tips-card{
+    margin-top:15px;
+    padding:12px;
+    background:#172554;
+    border-radius:8px;
+    border:1px solid #1d4ed8;
+  }
+  
+  .tips-card h4{
+    color:#60a5fa;
+  }
+  
+  .tips-card ul{
+    list-style:disc;
+    font-size:0.8em;
+    padding-left:20px;
+    color: #cbd5e1;
+  }
+  
+  .tips-card li{
+    margin-bottom:6px;
+  }

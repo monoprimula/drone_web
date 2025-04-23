@@ -1,0 +1,93 @@
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #1f2937;
+    height: 100vh;
+    transition: width 0.3s ease;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    z-index: 1000;
+  }
+  
+  .sidebar-open {
+    width: 280px;
+  }
+  
+  .sidebar-closed {
+    width: 70px;
+  }
+  
+  .sidebar-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px;
+    background-color: #111827;
+    color: #60a5fa;
+    font-size: 18px;
+    font-weight: bold;
+  }
+  
+  .sidebar-menu {
+    flex: 1;
+    padding: 20px 0;
+    margin: 0;
+    list-style: none;
+  }
+  
+  .sidebar-menu li {
+    width: 100%;
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    transition: background-color 0.3s;
+    cursor: pointer;
+  }
+  
+  .sidebar-menu li.active, 
+  .sidebar-menu li:hover {
+    background-color: #2563eb;
+    color: white;
+  }
+  
+  .sidebar-menu .icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+  }
+  
+  .menu-text {
+    margin-left: 15px;
+    white-space: nowrap;
+    font-size: 16px;
+  }
+  
+  .sidebar-footer {
+    font-size: 12px;
+    text-align: center;
+    padding: 15px 0;
+    color: #8f9bb3;
+    background-color: #111827;
+  }
+  
+  .toggle-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    color: #bbb;
+  }
+  
+  .sidebar-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    width: 100%;
+    color: inherit;
+  }
+  
+  .sidebar-menu::-webkit-scrollbar {
+    display: none;
+  }

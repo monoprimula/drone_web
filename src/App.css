@@ -1,3 +1,21 @@
 .App {
   text-align: center;
 }
+body, html, #root, .app-container {
+  background-color: #0f172a;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.main-content {
+  background-color: transparent;
+  color: #fff;
+  height: 100%;
+  padding: 20px;
+}
+.main-content {
+  margin-top: 10px; 
+}

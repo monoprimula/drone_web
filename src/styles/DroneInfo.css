@@ -1,0 +1,102 @@
+.drone-info-container {
+  font-family: 'Segoe UI', sans-serif;
+  color: #fff;
+  padding: 20px;
+}
+
+.info-header, .last-flights, .card {
+  background-color: #1f2937;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.info-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.info-header h2 {
+  font-size: 24px;
+  margin: 0;
+}
+
+.drone-id {
+  color: #aaa;
+}
+
+.status-label {
+  background-color: #14532d;
+  color: #86efac;
+  padding: 5px 12px;
+  border-radius: 30px;
+  font-weight: 600;
+}
+
+.info-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card svg {
+  margin-bottom: 10px;
+}
+
+.battery { background: linear-gradient(135deg, #064e3b, #047857); }
+.speed { background: linear-gradient(135deg, #1e40af, #2563eb); }
+.altitude { background: linear-gradient(135deg, #581c87, #9333ea); }
+.connection { background: linear-gradient(135deg, #312e81, #4338ca); }
+
+.card-value {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 4px 0;
+}
+
+.card-detail {
+  margin-bottom: 8px;
+  font-size: 13px;
+  color: #ddd;
+}
+
+.progress-bar {
+  background: rgba(255,255,255,0.3);
+  height: 6px;
+  border-radius: 3px;
+}
+
+.progress-bar span {
+  display: block;
+  height: 100%;
+  border-radius: 3px;
+  background-color: rgba(255,255,255,0.9);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #1f2937;
+}
+
+th, td {
+  padding: 10px;
+  text-align: left;
+  color: #ccc;
+}
+
+thead th {
+  color: #fff;
+  border-bottom: 1px solid #374151;
+}
+
+tbody tr:hover {
+  background-color: #374151;
+}

@@ -1,0 +1,131 @@
+.connection-container {
+    font-family: 'Segoe UI', sans-serif;
+    color: #fff;
+    padding: 20px;
+  }
+  
+  .connection-card {
+    background-color: #1f2937;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+  
+  .connection-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+  }
+  
+  .connection-header svg {
+    margin-right: 15px;
+  }
+  
+  .connection-header h2 {
+    font-size: 1.4em;
+    margin: 0;
+  }
+  
+  .connection-header p {
+    font-size: 0.9em;
+    color: #9ca3af;
+    margin: 0;
+  }
+  
+  .connection-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+  }
+  
+  .connection-stat {
+    background-color: #374151;
+    padding: 12px;
+    border-radius: 8px;
+  }
+  
+  .connection-stat span {
+    color: #9ca3af;
+    font-size: 0.8em;
+    display: block;
+    margin: 5px 0;
+  }
+  
+  .connection-stat svg {
+    vertical-align: middle;
+    margin-right: 5px;
+  }
+  
+  .connection-stat b {
+    font-size: 1.1em;
+  }
+  
+  .signal-strength-bar-bg {
+    width: 100%;
+    height: 30px;
+    background-color: #374151;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  
+  .signal-strength-bar {
+    height: 100%;
+    padding-left: 10px;
+    display: flex;
+    align-items: center;
+    color: white;
+    transition: width 1s ease;
+  }
+  
+  .signal-message {
+    font-size: 0.8em;
+    color: #9ca3af;
+    margin-top: 8px;
+  }
+  
+  .channel-item {
+    display: flex;
+    align-items: center;
+    background-color: #374151;
+    padding: 8px;
+    border-radius: 6px;
+    margin:6px 0;
+  }
+  
+  .channel-item .status {
+    width: 10px;
+    height: 10px;
+    border-radius:50%;
+    margin-right:8px;
+  }
+  
+  .status.green {background-color:#22c55e;}
+  .status.yellow {background-color:#facc15;}
+  
+  .freq {
+    margin-left:auto;
+    color:#9ca3af;
+  }
+  
+  .suggestions-card {
+    margin-top: 15px;
+    background: #172554;
+    padding: 10px;
+    border: 1px solid #1d4ed8;
+    border-radius: 8px;
+  }
+  
+  .suggestions-card h4 {
+    color: #60a5fa;
+    margin-bottom: 8px;
+  }
+  
+  .suggestions-card ul {
+    font-size:0.8em;
+    padding-left:18px;
+  }
+  
+  .suggestions-card li {
+    margin-bottom:6px;
+  }

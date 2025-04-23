@@ -1,0 +1,42 @@
+.emergency-land-button {
+    background-color: #dc2626;
+    border-bottom: 4px solid #b91c1c;
+    color: #ffffff;
+    font-weight: bold;
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    border: none;
+  }
+  
+  .emergency-land-button:hover {
+    background-color: #b91c1c;
+  }
+  
+  .emergency-land-button.pressed {
+    background-color: #991b1b;
+    cursor: not-allowed;
+    box-shadow: none;
+  }
+  
+  .indicator {
+    width: 12px;
+    height: 12px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    margin-right: 8px;
+  }
+  
+  .indicator.loading {
+    animation: pulse-animation 1s infinite ease-in-out;
+  }
+  
+  @keyframes pulse-animation {
+    0% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.7; transform: scale(1.3); }
+    100% { opacity: 1; transform: scale(1); }
+  }
